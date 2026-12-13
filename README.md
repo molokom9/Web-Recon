@@ -1,5 +1,6 @@
 # Web-Recon
-<img width="1200" height="966" alt="image" src="https://github.com/user-attachments/assets/aad76ff7-616e-4ace-b25e-27c8dd76616c" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/296d90ba-61f5-4a56-a16f-e7e3d6f65531" />
+
 
 #  Разведка сайта: 3 базовые команды
 
