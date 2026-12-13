@@ -1,4 +1,6 @@
 # Web-Recon
+<img width="1200" height="966" alt="image" src="https://github.com/user-attachments/assets/aad76ff7-616e-4ace-b25e-27c8dd76616c" />
+
 #  Разведка сайта: 3 базовые команды
 
 >  Только для своих сайтов и легальных полигонов. Разведка чужих сайтов без разрешения незаконна.
